@@ -1,1 +1,1 @@
-# M3Y5
+# School Schedule CLI
